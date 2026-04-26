@@ -1,0 +1,9 @@
+<resources>
+    <color name="primaryBlue">#1976D2</color>
+    <color name="lightGrey">#F5F5F5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="textDark">#212121</color>
+    <color name="textGrey">#757575</color>
+    <color name="red">#D32F2F</color>
+    <color name="blackOverlay">#66000000</color>
+</resources>
